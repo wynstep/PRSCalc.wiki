@@ -5,9 +5,9 @@ The latest release of **python** (3.7.2) is available [here](https://www.python.
 The latest release of **R** (3.5.2) is available [here](https://cran.ma.imperial.ac.uk).
 
 Once installed, please import the following **R** packages: <br>
-* ** ggplot2 ** --> `install.packages("ggplot2")`
-* ** optparse ** --> `install.packages("optparse")`
-* ** biomaRt **
+* **ggplot2** --> `install.packages("ggplot2")`
+* **optparse** --> `install.packages("optparse")`
+* **biomaRt**
 ```
   if (!requireNamespace("BiocManager", quietly = TRUE))
   install.packages("BiocManager")
