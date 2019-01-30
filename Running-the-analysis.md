@@ -6,8 +6,8 @@ Before running the analysis, please perform a quality check on your input data.
 PRSCalc accepts any tab delimited file that respect the [PRSice2](https://choishingwan.github.io/PRSice/step_by_step/) format:
 
 | SNP      | CHR |  BP  | A1  | A2  | OR  | SE  | P |
-| ----------- | ----------- |
-| rs3094315      | 1       | 752566 | A | G | 0.9912 |  0.0229 | 0.7009 |
+| ---------| ----|------|-----|-----|-----|-----|---|
+| rs3094315| 1   | 752566 | A | G | 0.9912 |  0.0229 | 0.7009 |
 | rs3131972      | 1       | 752721 | A | G | 1.007 |  0.0228 | 0.769 |
 
 A good resource for downloading GWAS association data is [GWAS catalog](https://www.ebi.ac.uk/gwas/). PRSCalc provides a script for converting the GWAS association data (downloaded from GWAS catalog) into PRSice2 format.
