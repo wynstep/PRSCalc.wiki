@@ -23,7 +23,7 @@ This mode of analysis is just an automatised procedure for conducting the analys
 The manual PRS calculation is composed of several steps:
 - **Filtering** process of single-patient mutations, according to the quality of detected mutant alleles;
 - Comparison of the filtered, single-patient mutations with the GWAS;
-- Generate the PRS score defined as: ![equation](http://latex.codecogs.com/gif.download?%5Csum%20%28x_i%20*%20w_i%29) where *Xi* is the number of alleles for a specific trait (0,1,2,3) and *Wi* is the weight (Odds-ratio or beta) of the mutation, when compared with the disease.
+- Generate the PRS score defined as: ![equation](http://latex.codecogs.com/gif.latex?%5Csum%20%28x_i%20*%20w_i%29) where *Xi* is the number of alleles for a specific trait (0,1,2,3) and *Wi* is the weight (Odds-ratio or beta) of the mutation, when compared with the disease.
 - Assess the distance of the calculated PRS score with the PRS scores generated from a "synthetic" population of 100,000 individuals. The calculated PRS score is then converted into a z-score and the position on the normal distribution is then plotted.
 
 # Notes
