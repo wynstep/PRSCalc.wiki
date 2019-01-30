@@ -20,7 +20,11 @@ The converted file will acquire **prsice.assoc** extension and is ready-to-use.
 PRSCalc accepts any VCF file that respect the **4.0+** format (earlier version have not been tested). The file can be both gzipped or in a plain text format.
 
 ## Sample data
-For the 
+PRSCalc provides two sample files for a quick test-round:
+#### test_data/sample.vcf.gz
+VCF file downloaded from the [TCGA database](https://portal.gdc.cancer.gov). It's referred to an **healthy woman** (control group for the BRCA-US project).
+#### src/breast_cancer.assoc
+GWAS association file extracted from the [GWAS catalog](https://www.ebi.ac.uk/gwas/) for the breast carcinoma. It integrates a total of 77 studies, for a total of **1,414** associated mutations.
 
 # Running the analysis
 
