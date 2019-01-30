@@ -19,8 +19,8 @@ The converted file will acquire **prsice.assoc** extension and is ready-to-use.
 ### VCF file
 PRSCalc accepts any VCF file that respect the **4.0+** format (earlier version have not been tested). The file can be both gzipped or in a plain text format.
 
-## Sample data
-PRSCalc provides two sample files for a quick test-round:
+## Example data
+PRSCalc provides two example files for a dry run:
 #### test_data/sample.vcf.gz
 VCF file downloaded from the [TCGA database](https://portal.gdc.cancer.gov). It's referred to an **healthy woman** (control group for the BRCA-US project).
 #### src/breast_cancer.assoc
