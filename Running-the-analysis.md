@@ -31,4 +31,4 @@ Once all the input data are ready, we can easily start the analysis.
 - For the _prsice_ analysis:
 `python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode prsice`
 
-For a detailed explanation of the differences between _manual_ and _prsice_, please refer to the [Home]()
+For a detailed explanation of the differences between _manual_ and _prsice_, please refer to the [Home](https://github.com/wynstep/PRSCalc/wiki)
