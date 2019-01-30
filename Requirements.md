@@ -13,4 +13,4 @@ Once installed, please import the following **R** packages: <br>
   install.packages("BiocManager")
   BiocManager::install("biomaRt", version = "3.8")
 ```
-* ** reshape2 ** --> `install.packages("reshape2")`
+* **reshape2** --> `install.packages("reshape2")`
