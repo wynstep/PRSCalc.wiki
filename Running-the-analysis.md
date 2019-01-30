@@ -23,16 +23,20 @@ PRSCalc accepts any VCF file that respect the **4.0+** format (earlier version h
 PRSCalc provides two example files for a dry run:
 #### test_data/sample.vcf.gz
 VCF file downloaded from the [TCGA database](https://portal.gdc.cancer.gov). It's referred to an **healthy woman** (control group for the BRCA-US project).
-#### src/breast_cancer.assoc
-GWAS association file extracted from the [GWAS catalog](https://www.ebi.ac.uk/gwas/) for the breast carcinoma. It integrates a total of 77 studies, for a total of **1,414** associated mutations.
+#### src/breast_cancer.prsice.assoc
+GWAS association file extracted from the [GWAS catalog](https://www.ebi.ac.uk/gwas/) for the breast carcinoma and converted in the PRSice format. It integrates a total of 77 studies, for a total of **1,414** associated mutations.
 
 # Running the analysis
 
 Once all the input data are ready, we can easily start the analysis.
 - For running the _manual_ calculation: <br>
 `python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode manual`
+using the example data: <br>
+`python PRSCalc.py --vcf test_data/sample.vcf.gz --gwas src/breast_cancer.prsice.assoc --mode manual`
 
 - For the _prsice_ analysis:
 `python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode prsice`
+using the example data: <br>
+`python PRSCalc.py --vcf test_data/sample.vcf.gz --gwas src/breast_cancer.prsice.assoc --mode prsice`
 
 For a detailed explanation of the differences between _manual_ and _prsice_, please refer to the [Home](https://github.com/wynstep/PRSCalc/wiki)
