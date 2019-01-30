@@ -30,12 +30,12 @@ GWAS association file extracted from the [GWAS catalog](https://www.ebi.ac.uk/gw
 
 Once all the input data are ready, we can easily start the analysis.
 - For running the _manual_ calculation: <br>
-`python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode manual`
+`python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode manual`<br>
 using the example data: <br>
 `python PRSCalc.py --vcf test_data/sample.vcf.gz --gwas src/breast_cancer.prsice.assoc --mode manual`
 
 - For the _prsice_ analysis:
-`python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode prsice`
+`python PRSCalc.py --vcf <vcf file to analyse> --gwas <gwas association file> --mode prsice`<br>
 using the example data: <br>
 `python PRSCalc.py --vcf test_data/sample.vcf.gz --gwas src/breast_cancer.prsice.assoc --mode prsice`
 
