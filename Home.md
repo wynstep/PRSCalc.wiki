@@ -12,7 +12,7 @@ The results of these GWAS (Genome-Wide Association Studies) are stored and organ
 The comparison between the mutation profile for an individual and a GWAS study, is then translated into a **score** called **PRS** (Polygenic Risk Score). The PRS summarise genome-wide genotype data into a single variable that measures genetic liability to a disorder or a trait. Technically, the PRS is calculated from GWAS summary statistics, summing the number of risk alleles carried by an individual, weighted by the effect size from the discovery GWAS.
 
 # PRSCalc
-PRSCalc is a python/R tools for calculating one PRS score, starting from a custom GWAS association study and a mutation profile of a single patient.
+PRSCalc is a python/R tool for calculating one PRS score, starting from a custom GWAS association study and a mutation profile of a single patient.
 
 The tool provides two modes of analysis: **manual** and **prsice**
 
