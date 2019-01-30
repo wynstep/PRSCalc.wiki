@@ -28,3 +28,10 @@ This tab-separated file contains the partial-PRS scores for the patient-specific
 
 This tab-separated file contains the partial-PRS scores for **all** the mutations contained int the GWAS association file.<br>
 **Please Note: The sum of the partial-PRS scores represent the total PRS score for the submitted GWAS file and represents the **maximum** PRS score for the specific disease (object of the comparison).
+
+#### scaled_prs_distribution.png
+
+![](https://github.com/wynstep/PRSCalc/raw/master/results/1027PM_2019January29/scaled_prs_distribution.png)
+
+This analysis aims at capturing the statistical significance between the calculated PRS score and a synthetic population composed of 100,000 different people. In this analysis we assume that the distribution of PRS scores follow a normal shape. <br>
+The patient-specific PRS score is then scaled and transformed into a z-score. 
